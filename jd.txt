@@ -1,0 +1,20 @@
+Job Title: Data Analyst
+
+Company: Analytics Solutions Inc.
+
+Location: Remote
+
+Job Description:
+We are looking for a detail-oriented Data Analyst to join our team. The candidate will be responsible for collecting, processing, and analyzing data to provide actionable insights.
+
+Responsibilities:
+- Collect and clean large datasets from multiple sources
+- Perform statistical analysis and data modeling
+- Create dashboards and reports to communicate findings
+- Collaborate with cross-functional teams to support business decisions
+
+Required Skills:
+- Proficiency in Python, SQL, and Excel
+- Experience with data visualization tools (Tableau, Power BI, etc.)
+- Strong analytical and problem-solving skills
+- Excellent written and verbal communication

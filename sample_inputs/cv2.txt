@@ -1,0 +1,27 @@
+Name: John Smith
+
+Contact: johnsmith@example.com | +1 555-5678
+
+Profile:
+Experienced data analyst with a strong background in data cleaning, visualization, and statistical modeling. Passionate about turning data into actionable insights for business growth.
+
+Experience:
+Data Analyst | Insight Analytics | Feb 2020 - Present
+- Analyzed sales and marketing data to identify trends and opportunities
+- Built interactive dashboards with Power BI and Tableau
+- Collaborated with teams to optimize reporting processes
+
+Junior Data Analyst | DataVision | Jan 2018 - Jan 2020
+- Cleaned and structured large datasets
+- Conducted exploratory data analysis for new projects
+- Produced visual reports for management
+
+Education:
+B.Sc. in Statistics | University of Data Science | 2014 - 2018
+
+Skills:
+- Python, SQL, Excel
+- Tableau, Power BI
+- Data Cleaning & Preprocessing
+- Statistical Analysis & Modeling
+- Reporting & Dashboard Creation

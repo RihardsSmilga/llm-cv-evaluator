@@ -1,0 +1,27 @@
+Name: Jane Doe
+
+Contact: janedoe@example.com | +1 555-1234
+
+Profile:
+Highly motivated data analyst with 3 years of experience in collecting, analyzing, and visualizing data to support business strategies.
+
+Experience:
+Data Analyst | TechCorp | Jan 2021 - Present
+- Processed and analyzed large datasets using Python and SQL
+- Developed interactive dashboards using Tableau for sales and marketing teams
+- Collaborated with stakeholders to optimize reporting processes
+
+Junior Data Analyst | InfoAnalytics | Jun 2019 - Dec 2020
+- Assisted in cleaning and structuring raw data
+- Generated reports and visualizations for management
+- Conducted exploratory data analysis for new projects
+
+Education:
+B.Sc. in Statistics | University of Data Science | 2015 - 2019
+
+Skills:
+- Python, SQL, Excel
+- Tableau, Power BI
+- Data Cleaning & Preprocessing
+- Statistical Analysis & Modeling
+- Communication & Presentation
